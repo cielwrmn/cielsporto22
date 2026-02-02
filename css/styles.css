@@ -1,0 +1,627 @@
+p{
+    font-family: 'Sora', sans-serif;
+    color: #272121;
+}
+
+.headings{
+    font-family: 'Russo One', sans-serif;
+    font-size: 2.5rem;
+}
+
+.padding{
+    padding: 8%;
+}
+
+.bubble{
+    background-color: #F6E9E9;
+    padding: 3%;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.boob{
+    text-align: center;
+}
+
+
+/* navbar */
+
+#navbar{
+    position: fixed;
+    z-index: 2;
+}
+
+.navbar{
+    background-color: #363333;
+    color: #F6E9E9;
+}
+
+.navbar-brand, .nav-link{
+    font-family: 'Sora', sans-serif;
+}
+
+.navbar-brand{
+    padding-right: 1210px;
+}
+
+.nav-link{
+    margin-left: 0;
+    text-align: right;
+}
+
+
+
+/* title */
+
+#title{
+    background-color: #cc3d0b;
+    padding-top: 10%;
+}
+
+.picture{
+    width: 560px;
+    height: 560px;
+}
+
+.textBubble{
+    background-color: #F6E9E9;
+    padding: 4%;
+    border-radius: 20px;
+    width: 50%;
+    opacity: 1;
+    z-index: 1;
+}
+
+#title .textBubble{
+    width: 100%;
+}
+
+.titlePic{
+    background-color: #FFFFFF;
+    padding: 2%;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.titleText{
+    font-family: 'Russo One', sans-serif;
+    font-size: 4rem;
+    color: #272121;
+    
+}
+
+.titleHeading{
+    font-family: 'Sora', sans-serif;
+    font-size: 1.5rem;
+    color: #363333;
+}
+
+.logoAstro{
+    padding-top: 5%;
+    padding-left: 20%;
+}
+
+.logoAstro img{
+    width: 400px;
+    height: 400px;
+    animation: jedagJedug 1.5s infinite ease-in-out;
+}
+
+@keyframes jedagJedug{
+    0%{
+        transform: translateY(-30px);
+    }
+
+    50%{
+        transform: translateY(30px);
+    }
+
+    100%{
+        transform: translateY(-30px);
+    }
+}
+
+/* about */
+
+#about{
+    margin: 0;
+}
+
+.aboutBg{
+    position: relative;
+    background-image: url(background1.png);
+    background-position: top;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: 100%;
+    padding-top: 13%;
+    padding-bottom: 12%;
+    z-index: -1;
+    
+}
+
+.aboutMain{
+    position: absolute;
+}
+
+.line{
+    width: 40%;
+    height: 5%;
+    color: #E16428;
+    border: 1px solid;
+    height: 2%;
+}
+
+
+/* portfolio */
+
+.portfolioTitle{
+    background-color: #cc3d0b;
+    text-align: center;
+    padding: 23%;
+}
+
+.reveal{
+    transform: translateY(150px);
+    opacity: 0;
+    transition: 2s all ease;
+}
+
+.reveal.active{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+.circle1{
+    background-color: #F6E9E9;
+    height: 350px;
+    width: 350px;
+    border-bottom-right-radius: 100%;
+    position: absolute;
+    top: 1646px;
+    left: 0;
+    z-index: 1;
+}
+
+.circle2{
+    background-color: #F6E9E9;
+    height: 350px;
+    width: 350px;
+    border-top-left-radius: 100%;
+    position: absolute;
+    top: 2105px;
+    left: 1170px;
+    z-index: 1;
+}
+
+.circle1:hover, .circle2:hover{
+    transform: scale(1.2);
+    transition: 1.5s;
+}
+
+.portTitle{
+    font-family: 'Russo One', sans-serif;
+    font-size: 4rem;
+}
+
+.portTitle:hover{
+    color: #F6E9E9;
+    transform: scale(1.2);
+    transition: 1s ease-out;
+}
+
+.sections{
+    text-align: center;
+    font-family: 'Russo One', sans-serif;
+    font-size: 3rem;
+    padding-top: 1rem;
+    z-index: 2;
+}
+
+.padding2{
+    margin: 5%;
+}
+
+/* ddg */
+
+.bgPhoto{
+    background-image: url(background2.png);
+    background-position: bottom;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: 75%;
+    z-index: -1;
+}
+
+.photos{
+    text-align: center;
+    padding-bottom: 10%;
+}
+
+.contents{
+    padding: 2%;
+    text-align: center;
+}
+
+.square{
+    height: 540px;
+    width: 540px;
+    z-index: 0;
+}
+
+.portrait{
+    height: 960px;
+    width: 540px;
+    z-index: 0;
+}
+
+.land{
+    height: 320px;
+    width: 540px;
+}
+
+.rndm{
+    width: 540px;
+    height: 480px;
+}
+
+.no{
+    width: 540px;
+    height: 780px;
+}
+
+.poop{
+    width: 400px;
+    height: 500px;
+}
+
+
+/* gambar analog */
+
+.bgPhoto2{
+    background-image: url(background4.png);
+    background-position: top;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: 75%;
+    z-index: -1; 
+}
+
+
+/* coding */
+
+.coding{
+    background-color: #363333;
+}
+
+.carousel{
+    text-align: center;
+    margin: 10%;
+    z-index: 1;
+}
+
+.carousel-items{
+    height: 620px;
+    width: 1080px;
+}
+
+.codTitle{
+    color: #F6E9E9;
+}
+
+.mars{
+    position: absolute;
+    top: 7450px;
+    right: -400px;
+    z-index: 0;
+    width: 800px;
+    height: 800px;
+}
+
+
+
+
+/* overlays */
+
+.overlayTitle{
+    position: relative;
+    font-size: 20px;
+    font-family: 'Sora', sans-serif;
+    font-weight: bold;
+    color: white;
+    top: 30%;
+    
+}
+
+.overlayText{
+    position: relative;
+    font-size: 16px;
+    color: white;
+    top: 35%;
+}
+
+.overlaySqu{
+    position: relative;
+    height: 540px;
+    width: 540px;
+    bottom: 540px;
+    left: 44px;
+    opacity: 0;
+    transition: .5s;
+    background-color: #272121;
+    border-radius: 20px;
+    z-index: 1;
+    margin-bottom: -540px;
+}
+
+.overlayPort{
+    position: relative;
+    height: 960px;
+    width: 540px;
+    bottom: 960px;
+    left: 42px;
+    opacity: 0;
+    transition: .5s;
+    background-color: #272121;
+    border-radius: 20px;
+    z-index: 1;
+    margin-bottom: -960px;
+}
+
+.overlayLand{
+    position: relative;
+    height: 320px;
+    width: 540px;
+    bottom: 320px;
+    left: 43px;
+    opacity: 0;
+    transition: .5s;
+    background-color: #272121;
+    border-radius: 20px;
+    z-index: 1;
+    margin-bottom: -320px;
+}
+
+.overlayRandom{
+    position: relative;
+    width: 540px;
+    height: 480px;
+    bottom: 480px;
+    left: 43px;
+    opacity: 0;
+    transition: .5s;
+    background-color: #272121;
+    border-radius: 20px;
+    z-index: 1;
+    margin-bottom: -320px;
+}
+
+.overlayNo{
+    position: relative;
+    width: 540px;
+    height: 780px;
+    bottom: 780px;
+    left: 43px;
+    opacity: 0;
+    transition: .5s;
+    background-color: #272121;
+    border-radius: 20px;
+    z-index: 1;
+    margin-bottom: -780px;
+}
+
+.overlayPoop{
+    position: relative;
+    width: 400px;
+    height: 500px;
+    bottom: 500px;
+    left: 114px;
+    opacity: 0;
+    transition: .5s;
+    background-color: #272121;
+    border-radius: 20px;
+    z-index: 1;
+    margin-bottom: -500px;
+}
+
+.eight .overlaySqu, .ten .overlaySqu, .log2 .overlaySqu, .log4 .overlaySqu{
+    left: 43px;
+}
+
+.col-lg-12 .overlayPort{
+    left: 448px;
+}
+
+.one:hover .overlaySqu, .two:hover .overlayPort, .three:hover .overlayLand, .four:hover .overlayLand, .five:hover .overlaySqu, .six:hover .overlayPort, .seven:hover .overlayRandom, .eight:hover .overlaySqu, .nine:hover .overlayNo, .ten:hover .overlaySqu{
+    opacity: 0.5;
+}
+
+.log1:hover .overlaySqu, .log2:hover .overlaySqu, .log3:hover .overlaySqu, .log4:hover .overlaySqu, .log5:hover .overlaySqu, .log6:hover .overlayNo, .log7:hover .overlayPoop, .log8:hover .overlayRandom{
+    opacity: 0.5;
+}
+
+.overlayCaro{
+    opacity: 0;
+    transition: 0.5;
+    background-color: #272121;
+    position: relative;
+    height: 620px;
+    width: 1080px;
+    top: 620px;
+    margin-bottom: -620px;
+}
+
+.carOne:hover .overlayCaro{
+    opacity: 0.5;
+}
+
+
+/* alay gw tau */
+
+.fadeInLeft{
+    -webkit-animation: fadeInLeft 1.2s both;
+    -moz-animation: fadeInLeft 1.2s both;
+    -o-animation: fadeInLeft 1.2s both;
+    animation: fadeInLeft 1.2s both;
+}
+
+@-webkit-keyframes fadeInLeft{
+    0%{
+        opacity: 0;
+        -webkit-transform: translateX(-50px);
+    }
+    100%{
+        opacity: 1;
+        -webkit-transform: translateX(0px);
+    }
+}
+
+@-moz-keyframes fadeInLeft{
+    0%{
+        opacity: 0;
+        -moz-transform: translateX(-50px);
+    }
+    100%{
+        opacity: 1;
+        -moz-transform: translateX(0px);
+    }
+}
+
+@-o-keyframes fadeInLeft{
+    0%{
+        opacity: 0;
+        -o-transform: translateX(-50px);
+    }
+    100%{
+        opacity: 1;
+        -o-transform: translateX(0px);
+    }
+}
+
+@keyframes fadeInLeft{
+    0%{
+        opacity: 0;
+        transform: translateX(-50px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateX(0px);
+    }
+}
+
+
+.fadeInRight{
+    -webkit-animation: fadeInRight 1.2s both;
+    -moz-animation: fadeInRight 1.2s both;
+    -o-animation: fadeInRight 1.2s both;
+    animation: fadeInRight 1.2s both;
+}
+
+@-webkit-keyframes fadeInRight{
+    0%{
+        opacity: 0;
+        -webkit-transform: translateX(50px);
+    }
+    100%{
+        opacity: 1;
+        -webkit-transform: translateX(0px);
+    }
+}
+
+@-moz-keyframes fadeInRight{
+    0%{
+        opacity: 0;
+        -moz-transform: translateX(50px);
+    }
+    100%{
+        opacity: 1;
+        -moz-transform: translateX(0px);
+    }
+}
+
+@-o-keyframes fadeInRight{
+    0%{
+        opacity: 0;
+        -o-transform: translateX(50px);
+    }
+    100%{
+        opacity: 1;
+        -o-transform: translateX(0px);
+    }
+}
+
+@keyframes fadeInRight{
+    0%{
+        opacity: 0;
+        transform: translateX(50px);
+    }
+    100%{
+        opacity: 1;
+        transform: translateX(0px);
+    }
+}
+
+
+
+/* contacts */
+
+#contacts{
+    text-align: center;
+    background-color: #272121;
+    margin: 0;
+    padding: 10%;
+}
+
+.cta{
+    background-color: #cc3d0b;
+    width: 80%;
+    height: 40%;
+    padding: 15%;
+    margin: auto;
+}
+
+.cta-text{
+    color: #F6E9E9;
+    font-size: 1.5rem;
+}
+
+.fa-brands{
+    color: #F6E9E9;
+    font-size: 2rem;
+    margin-left: 2%;
+    margin-right: 2%;
+}
+
+.fa-brands:hover{
+    transform: scale(1.2);
+    transition: 0.5s ease;
+}
+
+.copy{
+    position: relative;
+    bottom: -170px;
+    text-align: center;
+}
+
+.copyright{
+    color: #F6E9E9;
+    margin-left: auto;
+}
+
+
+/* photography */
+
+.photography h4{
+    color: #fff;
+    position: relative;
+    margin-top: 18%;
+    font-size: 5rem;
+}
+
+.photography{
+    background-image: 'url(images/photography/1.jpg)';
+    background-size: cover;
+    height: 820px;
+    width: 1520px;
+}
